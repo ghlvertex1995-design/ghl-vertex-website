@@ -1088,6 +1088,13 @@ export default function GhlSetupServicesPage() {
         heading="Explore Related CRM and Automation Services"
         services={[
           {
+            title: "SaaS CRM Setup Services",
+            href: "/solutions/saas-crm/",
+            badge: "Software as a Service",
+            description:
+              "Turn GoHighLevel into a recurring software business with automated SaaS mode, Stripe billing, and client onboarding.",
+          },
+          {
             title: "Workflow Automation Services",
             href: "/services/workflow-automation-services/",
             badge: "Process Automation",

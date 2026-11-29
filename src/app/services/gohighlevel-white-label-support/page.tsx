@@ -679,6 +679,13 @@ export default function GoHighLevelWhiteLabelSupportPage() {
       <RelatedServices
         services={[
           {
+            title: "SaaS CRM Setup Services",
+            href: "/solutions/saas-crm/",
+            badge: "SaaS Business Launch",
+            description:
+              "Configure GoHighLevel SaaS mode, automated Stripe billing, and branded sub-account provisioning.",
+          },
+          {
             title: "GoHighLevel Setup Services",
             href: "/services/ghl-setup-services/",
             badge: "Core Architecture",
